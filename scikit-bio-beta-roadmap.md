@@ -30,11 +30,11 @@ The most up-to-date information will be on the [milestones](https://github.com/b
 
 ## Expected Releases:
  - [0.3.0](https://github.com/biocore/scikit-bio/milestones/0.3.0:%20The%20Contingency%20Plan) : Create a contingency table. This will provide context for many of the statistical methods already in scikit-bio.
- - [0.3.1] Add biom file format to skbio.io
- - [0.3.2] Clean up Alignment API and better integrate alignment-algorithms with sequence objects and collections.
- - [0.3.3] Clean up TreeNode API, potentially change underlying implementation to make more efficient.
- - [0.3.4] Make DistanceMatrix/DissimilarityMatrix more efficient with some API changes. Inheritance will be broken between these two objects. 
- - [0.3.5] Clean up skbio.stats.ordination subpackage.
- - [0.3.6] Verify that all objects meet a consistent interface defined by an ABC (abstract base class).
- - [0.4.0] Wrap up any loose ends. Add phylogenetic diversity metrics.
+ - [0.3.1](#) : Add biom file format to skbio.io
+ - [0.3.2](#) : Clean up Alignment API and better integrate alignment-algorithms with sequence objects and collections.
+ - [0.3.3](#) : Clean up TreeNode API, potentially change underlying implementation to make more efficient.
+ - [0.3.4](#) : Make DistanceMatrix/DissimilarityMatrix more efficient with some API changes. Inheritance will be broken between these two objects. 
+ - [0.3.5](#) : Clean up skbio.stats.ordination subpackage.
+ - [0.3.6](#) : Verify that all objects meet a consistent interface defined by an ABC (abstract base class).
+ - [0.4.0](#) : Wrap up any loose ends. Add phylogenetic diversity metrics.
 
