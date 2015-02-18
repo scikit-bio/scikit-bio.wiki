@@ -24,3 +24,13 @@ Use this if you love python and bioinformatics! This is the final testing ground
  - beta
  - stable, consistent API, pending feedback
  
+
+# Roadmap
+The most up-to-date information will be on the [milestones](https://github.com/biocore/scikit-bio/milestones)
+
+## Expected Releases:
+ - [0.3.0](https://github.com/biocore/scikit-bio/milestones/0.3.0:%20The%20Contingency%20Plan) : Create a contingency table. This will provide context for many of the statistical methods already in scikit-bio.
+ - [0.3.-] Clean up Alignment API and better integrate alignment-algorithms with sequence objects and collections.
+ - [0.3.-] Clean up TreeNode API, potentially change underlying implementation to make more efficient.
+ - [0.3.-] Make DistanceMatrix/DissimilarityMatrix more efficient. 
+
