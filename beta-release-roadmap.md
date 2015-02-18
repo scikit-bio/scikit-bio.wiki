@@ -5,7 +5,7 @@ To achieve the quality of API that we expect from this package, there will be a 
 What this means:
 
 ## 0.2.x
-Use this if you need a bioinformatics library today that has a stable API (e.g. you are building software like [QIIME](http://qiime.org)).
+Use this if you need a bioinformatics library today that has a stable API (e.g. you are building software like [QIIME](http://qiime.org)). As is [the case for QIIME 1.9.0](https://github.com/biocore/qiime/blob/1.9.0/setup.py#L441), your package's ``install_requires`` should indicate that it depends on ``scikit-bio >= 0.2.2, < 0.3.0``. 
 
  - alpha
  - stable API
