@@ -5,16 +5,22 @@ To achieve the quality of API that we expect from this package, there will be a 
 What this means:
 
 ## 0.2.x
+Use this if you need a bioinformatics library today that has a stable API (e.g. [QIIME](http://qiime.org)).
+
  - alpha
  - stable API
  - critical bug fixes will be back-ported to this branch.
 
 ## 0.3.x
+Use this if you are a developer, want to become one, or if you want the latest features and can tolerate API instability.
+
  - alpha
  - unstable API, frequent releases
  - these are the changes we need to achieve 0.4.x
 
 ## 0.4.x
+Use this if you love python and bioinformatics! This is the final testing ground for our 1.0.0 release.
+
  - beta
  - stable, consistent API, pending feedback
  
