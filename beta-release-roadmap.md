@@ -36,5 +36,5 @@ The most up-to-date information will be on the [milestones](https://github.com/b
  - [0.3.4](#) : Make `DistanceMatrix`/`DissimilarityMatrix` more efficient, including some API changes. Inheritance will be broken between these two objects. 
  - [0.3.5](#) : Clean up `skbio.stats.ordination` subpackage.
  - [0.3.6](#) : Verify that all objects meet a consistent interface defined by an ABC (abstract base class).
- - [0.4.0](https://github.com/biocore/scikit-bio/milestones/0.4.0:%20Beta%20Release) : Wrap up any loose ends. Add phylogenetic diversity metrics.
+ - [0.4.0](https://github.com/biocore/scikit-bio/milestones/0.4.0:%20Beta%20Release) : Wrap up any loose ends. Add phylogenetic diversity metrics. Verify coverage is at 99%+
 
