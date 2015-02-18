@@ -19,7 +19,7 @@ Use this if you are a scikit-bio developer, want to become one, or if you want t
  - frequent releases
  - these are the changes we need to achieve 0.4.x
 
-## 0.4.x
+## 0.4.x (target date: 6 July 2015 to correspond with SciPy 2015)
 Use this if you love Python and bioinformatics! This is the final testing ground for our 1.0.0 release.
 
  - beta
