@@ -1,1 +1,0 @@
-This is the GSoC'15 ideas page for scikit-bio
