@@ -29,12 +29,9 @@ Use this if you love Python and bioinformatics! This is the final testing ground
 The most up-to-date information will be on the [milestones](https://github.com/biocore/scikit-bio/milestones). All releases will have a corresponding milestone, but the exact order and version numbers are not yet known for the minor releases.
 
 ## Expected Releases:
- - [0.3.0](https://github.com/biocore/scikit-bio/milestones/0.3.0:%20The%20Contingency%20Plan) : Create a contingency table class. This will provide context for many of the statistical methods already in scikit-bio.
- - [0.3.1](#) : Add BIOM file format to `skbio.io`.
- - [0.3.2](#) : Clean up `Alignment` API and better integrate alignment algorithms with sequence objects and collections.
- - [0.3.3](#) : Clean up `TreeNode` API, potentially change underlying implementation to make more efficient.
- - [0.3.4](#) : Make `DistanceMatrix`/`DissimilarityMatrix` more efficient, including some API changes. Inheritance will be broken between these two objects. 
- - [0.3.5](#) : Clean up `skbio.stats.ordination` subpackage.
- - [0.3.6](#) : Verify that all objects meet a consistent interface defined by an ABC (abstract base class).
- - [0.4.0](https://github.com/biocore/scikit-bio/milestones/0.4.0:%20Beta%20Release) : Wrap up any loose ends. Add phylogenetic diversity metrics. Verify coverage is at 99%+
-
+ - [0.3.0](https://github.com/biocore/scikit-bio/milestones/0.3.0:%20Sequences,%20Collections,%20and%20Alignments) : Clean up `Alignment` API and better integrate alignment algorithms with sequence objects and collections.
+ - [0.3.1](#) : Clean up `TreeNode` API, potentially change underlying implementation to make more efficient.
+ - [0.3.2](#) : Make `DistanceMatrix`/`DissimilarityMatrix` more efficient, including some API changes. Inheritance will be broken between these two objects. 
+ - [0.3.3](#) : Clean up `skbio.stats.ordination` subpackage.
+ - [0.3.4](#) : Verify that all objects meet a consistent interface defined by an ABC (abstract base class).
+ - [0.4.0](https://github.com/biocore/scikit-bio/milestones/0.4.0:%20Beta%20Release) : Wrap up any loose ends. Add phylogenetic diversity metrics. Verify coverage is at 99%+.
