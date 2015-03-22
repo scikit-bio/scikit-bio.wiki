@@ -2,7 +2,7 @@ This page will cover the high-level steps needed to take scikit-bio from an alph
 
 To achieve the quality of API that we expect from this package, there will be a large number of API changes which we will document and deprecate (where possible, though **not all changes can be deprecated**). 
 
-**If you are a current user of scikit-bio, we recommend using the latest 0.2.x release version as the API will not change.** Development versions are not recommended, as they are less stable (and generally will not offer sufficient benefit to justify their use. The 0.3.x releases should be considered a fast moving target, but we will try to change only one aspect of the API at any given time to make this transition manageable. The 0.4.x releases should be considered stable and will be a significant improvement to 0.2.x.
+**If you are a current user of scikit-bio, we recommend using the latest 0.2.x release version as the API will not change.** Development versions are not recommended, as they are less stable and generally will not offer sufficient benefit to justify their use. The 0.3.x releases should be considered a fast moving target, but we will try to change only one aspect of the API at any given time to make this transition manageable. The 0.4.x releases should be considered stable and will be a significant improvement to 0.2.x.
 
 What this means:
 
